@@ -1,0 +1,7 @@
+OK n=27 t=62 a=37550594908: |S|=7 |H|=6 max matching=26 < 27; deficient window => M(27) >= 64
+OK negative control: a+1 does not pass the same Hall check (|H'|=7)
+OK n=27 t=61 a=57958771711: |S|=7 |H|=6 max matching=26 < 27; deficient window => M(27) >= 63
+OK negative control: a+1 does not pass the same Hall check (|H'|=7)
+OK n=27 t=60 a=43365451230: |S|=7 |H|=6 max matching=26 < 27; deficient window => M(27) >= 62
+OK negative control: a+1 does not pass the same Hall check (|H'|=7)
+ALL CHECKS PASSED
